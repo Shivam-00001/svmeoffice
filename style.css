@@ -1007,7 +1007,15 @@ a{color:inherit;text-decoration:none}
 
 /* * Default Desktop */
 .intro-img{
-    display:none;
+    display:block;
+        position:absolute;
+        inset:0;
+        width:100%;
+        height:100%;
+        object-fit:cover;
+        border-radius:25px;
+        filter:brightness(.35);
+        z-index:1;
 }
 
 .intro-content{
